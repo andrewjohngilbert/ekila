@@ -1,142 +1,146 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-81D6829LG0');
+  </script>
+
   <meta charset="utf-8">
-  <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
-  <!-- Replace the content tag with appropriate information -->
-  <meta name="description" content="We present EKILA; a decentralized framework that enables creatives to receive recognition and reward for their contributions to generative AI (GenAI). EKILA proposes a robust visual attribution technique and combines this with an emerging content provenance standard (C2PA) to address the problem of synthetic image provenance">
-  <meta property="og:title" content="Ekila: synthetic media provenance and attribution for generative art"/>
-  <meta property="og:description" content="We present EKILA; a decentralized framework that enables creatives to receive recognition and reward for their contributions to generative AI (GenAI). EKILA proposes a robust visual attribution technique and combines this with an emerging content provenance standard (C2PA) to address the problem of synthetic image provenance"/>
-  <meta property="og:url" content="https://andrewjohngilbert.github.io/ekila/"/>
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
-  <meta property="og:image" content="assets/ekila_teaser.png" />
-  <meta property="og:image:width" content="1200"/>
-  <meta property="og:image:height" content="630"/>
-
-
-  <meta name="twitter:title" content="Ekila: synthetic media provenance and attribution for generative art">
-  <meta name="twitter:description" content="We present EKILA; a decentralized framework that enables creatives to receive recognition and reward for their contributions to generative AI (GenAI). EKILA proposes a robust visual attribution technique and combines this with an emerging content provenance standard (C2PA) to address the problem of synthetic image provenance">
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
-  <meta name="twitter:image" content="assets/ekila_teaser.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <!-- Keywords for your paper to be indexed by-->
-  <meta name="keywords" content="KEYWORDS SHOULD BE PLACED HERE">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-
   <title>Ekila: synthetic media provenance and attribution for generative art</title>
-  <link rel="icon" type="image/x-icon" href="static/images/favicon-32x32.png">
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
-  rel="stylesheet">
+  <meta name="description" content="We present EKILA; a decentralized framework that enables creatives to receive recognition and reward for their contributions to generative AI (GenAI).">
+  <meta name="author" content="Kar Balan, Shruti Agarwal, Simon Jenni, Andy Parsons, Andrew Gilbert, John Collomosse">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/ekila/">
 
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/ekila/">
+  <meta property="og:title" content="Ekila: synthetic media provenance and attribution for generative art">
+  <meta property="og:description" content="We present EKILA; a decentralized framework that enables creatives to receive recognition and reward for their contributions to generative AI (GenAI).">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/ekila/assets/Ekila_teaser.png">
+  <meta property="og:image:width" content="2418">
+  <meta property="og:image:height" content="490">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ekila: synthetic media provenance and attribution for generative art">
+  <meta name="twitter:description" content="We present EKILA; a decentralized framework that enables creatives to receive recognition and reward for their contributions to generative AI (GenAI).">
+  <meta name="twitter:image" content="https://andrewjohngilbert.github.io/ekila/assets/Ekila_teaser.png">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="Ekila: synthetic media provenance and attribution for generative art">
+  <meta name="citation_author" content="Kar Balan">
+  <meta name="citation_author" content="Shruti Agarwal">
+  <meta name="citation_author" content="Simon Jenni">
+  <meta name="citation_author" content="Andy Parsons">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_author" content="John Collomosse">
+  <meta name="citation_publication_date" content="2023">
+  <meta name="citation_conference_title" content="IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/ekila/assets/EKILA_Synthetic_Media_Provenance_and_Attribution_for_Generative_Art_Paper.pdf">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Ekila: synthetic media provenance and attribution for generative art",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Kar Balan"
+      },
+      {
+        "@type": "Person",
+        "name": "Shruti Agarwal"
+      },
+      {
+        "@type": "Person",
+        "name": "Simon Jenni"
+      },
+      {
+        "@type": "Person",
+        "name": "Andy Parsons"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      },
+      {
+        "@type": "Person",
+        "name": "John Collomosse"
+      }
+    ],
+    "datePublished": "2023",
+    "url": "https://andrewjohngilbert.github.io/ekila/",
+    "description": "We present EKILA; a decentralized framework that enables creatives to receive recognition and reward for their contributions to generative AI (GenAI).",
+    "image": "https://andrewjohngilbert.github.io/ekila/assets/Ekila_teaser.png",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops"
+    }
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="static/images/favicon-32x32.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-  <link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <link rel="stylesheet" href="static/css/project.css">
   <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script src="static/js/bulma-carousel.min.js"></script>
-  <script src="static/js/bulma-slider.min.js"></script>
-  <script src="static/js/index.js"></script>
+  <script defer src="static/js/project.js"></script>
 </head>
-<body>
+<body class="project-page">
 
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
+    </div>
+  </div>
 
-  <section class="hero">
-    <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <h1 class="title is-1 publication-title">Ekila: synthetic media provenance and attribution for generative art </h1>
-            <div class="is-size-5 publication-authors">
-              <!-- Paper authors -->
-              <span class="author-block">
-                <a href="F" target="_blank">Kar Balan</a><sup>[1]</sup>,</span>
-                <span class="author-block">
-                  <a href="https://research.adobe.com/person/shruti-agarwal/" target="_blank">Shruti Agarwal</a><sup>[2]</sup>,</span>
-                  <span class="author-block">
-                    <a href="https://scholar.google.co.uk/citations?user=AlA3q94AAAAJ&hl=en&inst=15262737669262836719&oi=sra" target="_blank">Simon Jenni</a><sup>[2]</sup>,</span>
-                  <span class="author-block">
-                    <a href="https://www.linkedin.com/in/andyparsons" target="_blank"> Andy Parsons </a><sup>[2]</sup>,</span>
-                  <span class="author-block">
-                    <a href="https://andrewjohngilbert.github.io/" target="_blank">Andrew Gilbert</a><sup>[1]</sup>,</span>
-                  <span class="author-block">
-                    <a href="http://personal.ee.surrey.ac.uk/Personal/J.Collomosse/" target="_blank">John Collomosse</a>[1,2]
-                  </span>
-                  </div>
-
-                  <div class="is-size-5 publication-authors">
-                    <span class="author-block">Unviersity of Surrey [1], Adobe Research [2]<br>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, 2023</span>
-                
-                  </div>
-
-                  <div class="column has-text-centered">
-                    <div class="publication-links">
-                         <!-- Arxiv PDF link -->
-                      <span class="link-block">
-                        <a href="https://andrewjohngilbert.github.io/ekila/assets/EKILA_Synthetic_Media_Provenance_and_Attribution_for_Generative_Art_Paper.pdf" target="_blank"
-                        class="external-link button is-normal is-rounded is-dark">
-                        <span class="icon">
-                          <i class="fas fa-file-pdf"></i>
-                        </span>
-                        <span>Paper</span>
-                      </a>
-                    </span>
-
-                    <!-- Supplementary PDF link -->
-                  <span class="link-block">
-                      <a href="https://andrewjohngilbert.github.io/ekila/assets/EKILA_Synthetic_Media_Provenance_and_Attribution_for_Generative_Art_SuppMat.zip" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-file-pdf"></i>
-                      </span>
-                      <span>Supplementary</span>
-                    </a>
-                  </span>
-  
-                  <!-- Github link -->
-                 <span class="link-block">
-                    <a href="https://andrewjohngilbert.github.io/ekila/assets/Ekila_Poster.pdf" target="_blank"
-                    class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fas fa-file-pdf"></i>
-                    </span>
-                    <span>Poster</span>
-                  </a>
-                </span>
-              
-
-                
-            </div>
-          </div>
-        </div>
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">Ekila: synthetic media provenance and attribution for generative art</h1>
+      <div class="publication-authors">
+        <span class="author-block"><a href="https://www.linkedin.com/in/kar-balan/" target="_blank" rel="noopener">Kar Balan</a><sup>1</sup>,</span>
+        <span class="author-block"><a href="https://research.adobe.com/person/shruti-agarwal/" target="_blank" rel="noopener">Shruti Agarwal</a><sup>2</sup>,</span>
+        <span class="author-block"><a href="https://scholar.google.co.uk/citations?user=AlA3q94AAAAJ&amp;hl=en&amp;inst=15262737669262836719&amp;oi=sra" target="_blank" rel="noopener">Simon Jenni</a><sup>2</sup>,</span>
+        <span class="author-block"><a href="https://www.linkedin.com/in/andyparsons" target="_blank" rel="noopener">Andy Parsons</a><sup>2</sup>,</span>
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a><sup>1</sup>,</span>
+        <span class="author-block"><a href="https://www.surrey.ac.uk/people/john-collomosse" target="_blank" rel="noopener">John Collomosse</a><sup>1,2</sup></span>
+      </div>
+      <div class="affiliations">
+        <span><sup>1</sup> University of Surrey</span>
+        <span><sup>2</sup> Adobe Research</span>
+      </div>
+      <p class="venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops 2023</p>
+      <div class="publication-links">
+        <a class="button" href="assets/EKILA_Synthetic_Media_Provenance_and_Attribution_for_Generative_Art_Paper.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
+        <a class="button" href="assets/EKILA_Synthetic_Media_Provenance_and_Attribution_for_Generative_Art_SuppMat.zip" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Supplementary</span></a>
+        <a class="button" href="assets/Ekila_Poster.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-image" aria-hidden="true"></i></span><span>Poster</span></a>
       </div>
     </div>
-  </div>
-</section>
+  </header>
 
-
-<!-- Teaser video-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section is-tight">
+    <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/Ekila_teaser.png">
-      <h2 class="subtitle has-text-centered">
-        EKILA combines robust visual attribution with Distributed Ledger Technology (DLT) to recognize and reward creative contributions to generative art. A cymbal generated by a Latent Diffusion Model (LDM) trained on LAION-400M is attributed to a subset of training images, credit weight apportioned, and royalties paid using our proposed method.
-      </h2>
+      <img src="assets/Ekila_teaser.png" alt="EKILA combines robust visual attribution with Distributed Ledger Technology (DLT) to recognize and reward creative contributions to generative art" width="2418" height="490">
+      <p class="figure-caption is-long">EKILA combines robust visual attribution with Distributed Ledger Technology (DLT) to recognize and reward creative contributions to generative art. A cymbal generated by a Latent Diffusion Model (LDM) trained on LAION-400M is attributed to a subset of training images, credit weight apportioned, and royalties paid using our proposed method.</p>
     </div>
   </div>
-</section>
-<!-- End teaser video -->
+  </section>
 
-<!-- Paper abstract -->
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
+  <section class="section is-band" id="abstract">
+    <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Abstract</h2>
@@ -148,79 +152,53 @@
       </div>
     </div>
   </div>
-</section>
-<!-- End paper abstract -->
+  </section>
 
-<!-- Teaser video-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section">
+    <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/Ekila_overview.jpg">
-      <h2 class="subtitle has-text-centered">
-        Ekila is a flexible model, integrating C2PA manifests with NFT to trace dynamic ownership of training data assets. Training images are minted as NFTs and carry a link (ARA) to each NFT within the C2PA metadata of the asset. The C2PA metadata thus provides a way to determine the current owner of an asset, including their wallet address, for receipt of royalties. This obviates the need to store the wallet address statically in the ingredient manifests.
-      </h2>
+      <h2 class="title is-3">Method overview</h2>
+      <img src="assets/Ekila_overview.jpg" alt="Ekila is a flexible model, integrating C2PA manifests with NFT to trace dynamic ownership of training data assets" width="1301" height="667" loading="lazy">
+      <p class="figure-caption is-long">Ekila is a flexible model, integrating C2PA manifests with NFT to trace dynamic ownership of training data assets. Training images are minted as NFTs and carry a link (ARA) to each NFT within the C2PA metadata of the asset. The C2PA metadata thus provides a way to determine the current owner of an asset, including their wallet address, for receipt of royalties. This obviates the need to store the wallet address statically in the ingredient manifests.</p>
     </div>
   </div>
-</section>
-<!-- End teaser video -->
+  </section>
 
-
-
-<!-- Paper poster -->
-
-  <section class="hero is-small is-light">
-  <div class="hero-body">
+  <section class="section is-band" id="poster">
     <div class="container">
-      <h2 class="title">Poster</h2>
-
-      <iframe  src="https://andrewjohngilbert.github.io/ekila/assets/Ekila_Poster.pdf" width="100%" height="700">
-          </iframe>
-        
+      <h2 class="title is-3">Poster</h2>
+      <iframe class="document-embed" src="assets/Ekila_Poster.pdf" title="Poster: Ekila: synthetic media provenance and attribution for generative art" loading="lazy"></iframe>
+      <div class="publication-links">
+        <a class="button" href="assets/Ekila_Poster.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Open the poster</span></a>
       </div>
     </div>
   </section>
-<!--End paper poster -->
 
-
-<!--BibTex citation -->
   <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <h2 class="title">BibTeX</h2>
-      <pre><code>@inproceedings{Balan:EKila:CVPRWS:2023,
-        AUTHOR = Balan, Kar and Agarwal, Shruti and Jenni, Simon  and Parsons, Andy and  Gilbert Andrew and Collomosse, John",
-        TITLE = "Ekila: synthetic media provenance and attribution for generative art",
-        BOOKTITLE = "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops",
-        YEAR = "2023",
-        ​}</code></pre>
-    </div>
-</section>
-<!--End BibTex citation -->
-
-
-
-  <footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
-
-          <p>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            You are free to borrow the of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
-            Commons Attribution-ShareAlike 4.0 International License</a>.
-          </p>
-
-        </div>
+    <div class="container">
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@inproceedings{Balan:EKila:CVPRWS:2023,
+  author    = {Balan, Kar and Agarwal, Shruti and Jenni, Simon and Parsons, Andy and Gilbert, Andrew and Collomosse, John},
+  title     = {Ekila: synthetic media provenance and attribution for generative art},
+  booktitle = {IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops},
+  year      = {2023}
+}</code></pre>
       </div>
     </div>
-  </div>
-</footer>
+  </section>
+  </main>
 
-<!-- Statcounter tracking code -->
-  
-<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+  <footer class="footer">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fekila%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2Fekila%2F&amp;text=Ekila%3A%20synthetic%20media%20provenance%20and%20attribution%20for%20generative%20art" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
 
-    <!-- End of Statcounter Code -->
-
-  </body>
-  </html>
+</body>
+</html>
